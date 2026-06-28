@@ -42,7 +42,7 @@ def show():
         top.after(2500,top.destroy)
     else:
         label_answer.configure(text=f'{result1/r2}  &  {result2/r2}')
-        label_answer.place(x=100, y=84)
+        label_answer.place(relx=0.5, y=97,anchor='center')
 
 
 top = tkinter.Tk()
